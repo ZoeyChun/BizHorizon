@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/vite-env.d.ts","./src/components/fontawesomeicon/fontawesomeicon.tsx","./src/components/fontawesomeicon/index.ts","./src/components/scoregauge/scoregauge.tsx","./src/components/scoregauge/index.ts","./src/components/viewresults/viewresults.tsx","./src/components/viewresults/index.ts"],"version":"5.9.3"}

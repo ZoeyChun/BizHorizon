@@ -1,0 +1,91 @@
+.wrapper {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px 18px 20px;
+  box-shadow: 0 4px 20px rgba(36, 48, 47, 0.1);
+}
+
+.embedded {
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
+}
+
+.compact {
+  width: 128px;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.svg {
+  display: block;
+  overflow: visible;
+}
+
+.scoreText {
+  font-size: 46px;
+  font-weight: 400;
+  fill: #172d2d;
+  font-family: "Founders Grotesk", "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: -1.5px;
+}
+
+.compactVisual {
+  position: relative;
+  width: 80px;
+  height: 54px;
+  flex-shrink: 0;
+}
+
+.compactScore {
+  position: absolute;
+  left: 50%;
+  top: 18px;
+  transform: translateX(-50%);
+  font-family: "Founders Grotesk", "Helvetica Neue", Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 36px;
+  color: #172d2d;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.badgeWrap {
+  display: flex;
+  justify-content: center;
+  height: 100%;
+}
+
+.badge {
+  display: inline-block;
+  color: #24302f;
+  border-radius: 9999px;
+  padding: 1px 14px;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Founders Grotesk", "Helvetica Neue", Arial, sans-serif;
+  white-space: nowrap;
+  line-height: 18px;
+}
+
+.compactBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  border-radius: 16px;
+  color: #24302f;
+  font-family: "Founders Grotesk", "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0.28px;
+  white-space: nowrap;
+}
